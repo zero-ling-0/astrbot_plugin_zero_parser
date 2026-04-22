@@ -4,4 +4,4 @@ desc: 高性能低耦合的万能链接解析器。支持的类型：视频、�
 help: 略
 version: v1.5.1
 author: Zhalslar
-repo: https://github.com/zero-ling-0/zero_tools
+repo: https://github.com/zero-ling-0/astrbot_plugin_zero_parser
